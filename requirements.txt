@@ -1,0 +1,7 @@
+streamlit
+pydantic
+google-genai
+edge-tts
+gTTS
+python-dotenv
+streamlit-autorefresh
